@@ -81,7 +81,7 @@ Hands-on work with Terraform and Azure infrastructure provisioning, configuratio
 ## Connect
 
 - GitHub: [@amitkrjha1996](https://github.com/amitkrjha1996)
-- LinkedIn: Add your LinkedIn profile URL here.
+- LinkedIn: [Amit Kumar Jha](https://www.linkedin.com/in/amitkumarjha-devops/)
 
 ---
 
