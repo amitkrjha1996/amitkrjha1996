@@ -1,53 +1,63 @@
-<h1 align="center">Hi 👋, I'm Amit Kumar Jha</h1>
-<h3 align="center">Azure & DevOps Engineer | Cloud Infrastructure | Automation | AI</h3>
+<h1 align="center">Hi, I'm Amit Kumar Jha 👋</h1>
+<h3 align="center">Azure & DevOps Engineer | Cloud Infrastructure | Automation</h3>
 
 <p align="center">
-  <a href="https://github.com/amitkrjha1996">
-    <img src="https://komarev.com/ghpvc/?username=amitkrjha1996&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  </a>
+  <a href="https://www.linkedin.com/in/amitkumarjha-devops/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/amitkrjha1996"><img src="https://img.shields.io/badge/GitHub-Profile-181717?logo=github&logoColor=white" alt="GitHub" /></a>
+  <img src="https://komarev.com/ghpvc/?username=amitkrjha1996&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
 <p align="center">
-  I build and automate cloud infrastructure, delivery pipelines and practical software solutions.
+  I design, automate and improve cloud infrastructure, CI/CD workflows and operational tooling, with a focus on Microsoft Azure and DevOps practices.
 </p>
 
-## About me
+## About
 
-- ☁️ Focused on Microsoft Azure, Azure DevOps and cloud infrastructure.
-- 🚀 Interested in CI/CD, Infrastructure as Code and container platforms.
-- 🔐 Building automation for Azure service-principal secret lifecycle management.
-- 🐳 Working with Docker, Azure Container Registry and standardized container images.
-- 🐧 Experienced with Linux/Unix and enterprise middleware administration.
-- 🤖 Exploring AI application development with Python, FastAPI and Ollama.
-- 📍 Based in India.
+- ☁️ Focus areas: Microsoft Azure, Azure DevOps, cloud infrastructure and platform automation.
+- 🧱 Infrastructure as Code with Terraform, reusable modules and environment-specific configuration.
+- 🔄 CI/CD and DevSecOps using GitHub Actions, pipeline automation and static security checks.
+- 🐳 Container engineering with Docker, container image hardening and registry workflows.
+- 🔐 Azure identity and service-principal lifecycle automation, expiry monitoring and secure secret handling.
+- 🐧 Enterprise operations experience across Linux/Unix and Oracle WebLogic / IBM WebSphere.
+- 🤖 Building practical AI-enabled applications with Python, FastAPI and Ollama.
 
-## Technical skills
+## Core technologies
 
 **Cloud:** Microsoft Azure, AWS, Google Cloud
 
-**DevOps & Infrastructure:** Azure DevOps, Git, GitHub, Terraform, Docker, Kubernetes, CI/CD
+**DevOps & IaC:** Azure DevOps, GitHub Actions, Terraform, Git, CI/CD
 
-**Programming & Scripting:** Python, PowerShell, Bash, JavaScript
+**Containers:** Docker, Kubernetes, Azure Container Registry, GHCR
 
-**Middleware:** Oracle WebLogic Server (11g/12c/14c), IBM WebSphere
+**Security & Automation:** Azure Key Vault, Entra ID, OIDC, Checkov, PowerShell, Bash, Python
 
 **Monitoring & Operations:** Prometheus, Grafana, Nagios, Zabbix, Splunk, ServiceNow, Jira
 
-## Featured engineering work
+**Middleware:** Oracle WebLogic Server (11g/12c/14c), IBM WebSphere
 
-### Azure Docker Golden Images
-Standardized container-image work for .NET and Node.js, with Azure Container Registry and Azure DevOps pipeline automation.
+## Featured projects
 
-### Azure SPN Secret Rotation Automation
-Automation for service-principal secret renewal, expiry tracking, Azure Key Vault storage, notifications and lifecycle cleanup.
+### 1. [Terraform Azure Landing Zone](https://github.com/amitkrjha1996/terraform-azure-landing-zone)
+A modular Azure landing-zone foundation with hub-and-spoke networking, Key Vault private access, governance, centralized monitoring, remote state design and GitHub Actions OIDC deployment workflow.
 
-### BharatAI
-An AI assistant project exploring Python, FastAPI, Ollama, JWT authentication and database-backed application design.
+**Tech:** Terraform · Azure · GitHub Actions · Checkov · OIDC
 
-### Infrastructure as Code
-Hands-on work with Terraform and Azure infrastructure provisioning, configuration and security practices.
+### 2. [Docker Golden Images](https://github.com/amitkrjha1996/docker-golden-images)
+Hardened and standardized container image pipelines for .NET 10 and Node.js 22, with automated security scanning, SBOM/provenance generation and image signing workflows.
 
-> Project descriptions summarize areas of work and learning. See each repository for implementation details.
+**Tech:** Docker · .NET · Node.js · GitHub Actions · Trivy · Cosign · GHCR
+
+### 3. [Azure SPN Secret Rotation](https://github.com/amitkrjha1996/azure-spn-secret-rotation)
+A sanitized portfolio implementation exploring service-principal inventory, secret lifecycle workflows, expiry tracking, secure Key Vault integration and audit-friendly automation.
+
+**Tech:** PowerShell · Microsoft Graph · Azure Key Vault · Pester · GitHub Actions
+
+### 4. [Wiki Article App](https://github.com/amitkrjha1996/wiki_article_app)
+A Python/Kivy application that retrieves Wikipedia articles of the day.
+
+**Tech:** Python · Kivy · API integration
+
+> Project descriptions reflect the public repositories. Azure deployment and live integrations are identified in each project README where they require external subscriptions or credentials.
 
 ## Certifications
 
@@ -59,30 +69,17 @@ Hands-on work with Terraform and Azure infrastructure provisioning, configuratio
 - Microsoft Certified: Azure Data Fundamentals (DP-900)
 - Microsoft Certified: Power BI Data Analyst Associate (PL-300)
 - Claude Certified Architect – Foundations
-- ISC² Certified in Cybersecurity (CC)
-- AWS Security Fundamentals
-
-## Selected repositories
-
-- [amitcv](https://github.com/amitkrjha1996/amitcv)
-- [wiki_article_app](https://github.com/amitkrjha1996/wiki_article_app)
 
 ## GitHub activity
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=amitkrjha1996&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=amitkrjha1996&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amitkrjha1996&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amitkrjha1996&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages" />
 </p>
 
 ## Connect
 
-- GitHub: [@amitkrjha1996](https://github.com/amitkrjha1996)
-- LinkedIn: [Amit Kumar Jha](https://www.linkedin.com/in/amitkumarjha-devops/)
+- **LinkedIn:** [linkedin.com/in/amitkumarjha-devops](https://www.linkedin.com/in/amitkumarjha-devops/)
+- **GitHub:** [github.com/amitkrjha1996](https://github.com/amitkrjha1996)
 
----
-
-<p align="center"><b>Build • Automate • Learn • Improve</b></p>
+<p align="center"><b>Build • Automate • Secure • Improve</b></p>
