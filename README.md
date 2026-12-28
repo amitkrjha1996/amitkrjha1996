@@ -52,7 +52,14 @@ A sanitized portfolio implementation exploring service-principal inventory, secr
 
 **Tech:** PowerShell · Microsoft Graph · Azure Key Vault · Pester · GitHub Actions
 
-### 4. [Wiki Article App](https://github.com/amitkrjha1996/wiki_article_app)
+### 4. [Azure DevOps CI/CD Platform](https://github.com/amitkrjha1996/azure-devops-cicd-platform)
+A reusable CI/CD reference platform for .NET 10 and Node.js 22 with automated tests, Docker builds, Trivy scanning, optional GHCR publishing, and a live Render-hosted Node.js demo with scheduled health monitoring.
+
+**Tech:** Azure DevOps YAML · GitHub Actions · Docker · .NET · Node.js · Trivy · Render
+
+**Live demo:** [API](https://amit-cicd-platform-api.onrender.com) · [Health check](https://amit-cicd-platform-api.onrender.com/healthz)
+
+### 5. [Wiki Article App](https://github.com/amitkrjha1996/wiki_article_app)
 A Python/Kivy application that retrieves Wikipedia articles of the day.
 
 **Tech:** Python · Kivy · API integration
