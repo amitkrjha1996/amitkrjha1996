@@ -9,6 +9,7 @@
   <a href="https://www.linkedin.com/in/amitkumarjha-devops/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/amitkrjha1996"><img src="https://img.shields.io/badge/GitHub-Profile-181717?logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://github.com/amitkrjha1996?tab=repositories"><img src="https://img.shields.io/badge/Portfolio-Projects-2F6FEB" alt="Portfolio projects" /></a>
+  <a href="https://github.com/amitkrjha1996/amit-kumar-jha-resume/raw/refs/heads/main/resume.pdf"><img src="https://img.shields.io/badge/Resume-Download-2EA44F?logo=adobeacrobatreader&logoColor=white" alt="Download resume PDF" /></a>
   <img src="https://komarev.com/ghpvc/?username=amitkrjha1996&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
@@ -95,6 +96,7 @@ Explore the repositories below for implementation details, architecture diagrams
 
 ## Connect
 
+- **Resume:** [Download PDF](https://github.com/amitkrjha1996/amit-kumar-jha-resume/raw/refs/heads/main/resume.pdf) · [View resume repository](https://github.com/amitkrjha1996/amit-kumar-jha-resume)
 - **LinkedIn:** [linkedin.com/in/amitkumarjha-devops](https://www.linkedin.com/in/amitkumarjha-devops/)
 - **GitHub:** [github.com/amitkrjha1996](https://github.com/amitkrjha1996)
 
