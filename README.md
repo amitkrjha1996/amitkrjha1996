@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./github-profile-banner.jpg" width="100%" alt="Amit Kumar Jha - Azure DevOps and Cloud Engineer" />
+</p>
+
 <h1 align="center">Hi, I'm Amit Kumar Jha 👋</h1>
 <h3 align="center">Azure DevOps Engineer | Cloud Infrastructure | Terraform | Docker | CI/CD</h3>
 
