@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./github-profile-banner.jpg" width="100%" alt="Amit Kumar Jha - Azure DevOps and Cloud Engineer" />
+  <img src="./Amit%20Kumar%20Jha%20Azure%20DevOps%20Banner.png" width="100%" alt="Amit Kumar Jha - Azure DevOps and Cloud Engineer" />
 </p>
 
 <h1 align="center">Hi, I'm Amit Kumar Jha 👋</h1>
