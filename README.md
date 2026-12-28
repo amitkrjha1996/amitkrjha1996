@@ -1,17 +1,20 @@
 <h1 align="center">Hi, I'm Amit Kumar Jha 👋</h1>
-<h3 align="center">Azure & DevOps Engineer | Cloud Infrastructure | Automation</h3>
+<h3 align="center">Azure DevOps Engineer | Cloud Infrastructure | Terraform | Docker | CI/CD</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/amitkumarjha-devops/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/amitkrjha1996"><img src="https://img.shields.io/badge/GitHub-Profile-181717?logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/amitkrjha1996?tab=repositories"><img src="https://img.shields.io/badge/Portfolio-Projects-2F6FEB" alt="Portfolio projects" /></a>
   <img src="https://komarev.com/ghpvc/?username=amitkrjha1996&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
 <p align="center">
-  I design, automate and improve cloud infrastructure, CI/CD workflows and operational tooling, with a focus on Microsoft Azure and DevOps practices.
+  I build and automate cloud infrastructure, secure CI/CD pipelines, container platforms and operational tooling. My work focuses on practical Azure and DevOps engineering, infrastructure as code, automation and reliability.
 </p>
 
 ## About
+
+Azure and DevOps engineer focused on building maintainable infrastructure and delivery workflows, improving deployment reliability, and applying security checks throughout the software delivery lifecycle.
 
 - ☁️ Focus areas: Microsoft Azure, Azure DevOps, cloud infrastructure and platform automation.
 - 🧱 Infrastructure as Code with Terraform, reusable modules and environment-specific configuration.
@@ -21,7 +24,7 @@
 - 🐧 Enterprise operations experience across Linux/Unix and Oracle WebLogic / IBM WebSphere.
 - 🤖 Building practical AI-enabled applications with Python, FastAPI and Ollama.
 
-## Core technologies
+## Technical skills
 
 **Cloud:** Microsoft Azure, AWS, Google Cloud
 
@@ -78,6 +81,8 @@ A Python/Kivy application that retrieves Wikipedia articles of the day.
 - Claude Certified Architect – Foundations
 
 ## GitHub activity
+
+Explore the repositories below for implementation details, architecture diagrams, CI workflows and project documentation. The projects are designed to demonstrate engineering practices without implying that subscription-dependent Azure deployments are live.
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=amitkrjha1996&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics" />
